@@ -3,7 +3,7 @@
 <br/>
 
 <div align="center">
-<b>AI infrastructure · LLM inference · KV cache systems · distributed systems · cloud backends</b><br/>
+<b>ML systems · LLM inference · KV cache · CUDA/GPU · PyTorch · C++</b><br/>
 <sub>Rutgers computer science and data science student. I work on inference latency, memory bandwidth, and throughput under real hardware constraints, and I contribute those fixes upstream.</sub><br/>
 <sub><a href="https://aryanputta.com">portfolio</a> · <a href="https://github.com/search?q=is%3Apr+author%3Aaryanputta+is%3Amerged+archived%3Afalse&type=pullrequests">merged open-source PRs</a> · <a href="https://www.linkedin.com/in/aryanputta">LinkedIn</a></sub>
 </div>
@@ -70,8 +70,8 @@
 <br/>
 
 <div align="center">
-<sub><b>Available for</b> software engineering, research engineering, systems engineering, and machine learning internships and co-ops, including off-cycle terms. Also AI infrastructure and ML systems roles, cloud and backend engineering, early member-of-technical-staff (MTS) programs, and founding or early-stage engineering at seed and Series A startups.</sub><br/>
-<sub>Undergraduate at Rutgers University, B.S. Computer Science and Data Science, class of 2028. Based in the New York and New Jersey area, open to relocation including San Francisco and the Bay Area, and to remote.</sub><br/>
+<sub><b>Looking for</b> Summer 2027 software engineering internships in ML systems, GPU/CUDA, and LLM inference infrastructure (off-cycle and co-op welcome).</sub><br/>
+<sub>Undergraduate at Rutgers University, B.S. Computer Science and Data Science, class of 2028. New York / New Jersey, open to relocation (SF Bay Area, Seattle) and remote.</sub><br/>
 <sub><a href="https://aryanputta.com/projects">systems project evidence</a> · <a href="https://aryanputta.com/blog/kv-cache-memory-wall">KV-cache writing</a> · <a href="https://aryanputta.com">aryanputta.com</a></sub>
 </div>
 
