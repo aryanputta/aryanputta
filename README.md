@@ -16,7 +16,7 @@
 
 <!-- pr-stats:start -->
 <div align="center">
-<sub><b>48 merged pull requests</b> across NVIDIA · MLH-Fellowship · solana-foundation · torch-spyre · Dynamo · FlashAttention · Kubernetes · Microsoft · simdutf · apache · ArduPilot · AWS · EleutherAI · HuggingFace · kornia · Liger Kernel · NVlabs · Pulumi · watertap-org — inference, CUDA, CI, and ML-systems internals</sub>
+<sub><b>49 merged pull requests</b> across NVIDIA · MLH-Fellowship · solana-foundation · torch-spyre · Dynamo · FlashAttention · Kubernetes · Microsoft · simdutf · apache · ArduPilot · AWS · EleutherAI · gprMax · HuggingFace · kornia · Liger Kernel · NVlabs · Pulumi · watertap-org — inference, CUDA, CI, and ML-systems internals</sub>
 </div>
 
 <br/>
@@ -35,6 +35,7 @@
 <img src="https://img.shields.io/badge/ArduPilot-1_merged-111111?style=flat-square&logo=github&logoColor=C9AA71" />
 <img src="https://img.shields.io/badge/AWS-1_merged-111111?style=flat-square&logo=amazonaws&logoColor=C9AA71" />
 <img src="https://img.shields.io/badge/EleutherAI-1_merged-111111?style=flat-square&logo=github&logoColor=C9AA71" />
+<img src="https://img.shields.io/badge/gprMax-1_merged-111111?style=flat-square&logo=github&logoColor=C9AA71" />
 <img src="https://img.shields.io/badge/HuggingFace-1_merged-111111?style=flat-square&logo=huggingface&logoColor=C9AA71" />
 <img src="https://img.shields.io/badge/kornia-1_merged-111111?style=flat-square&logo=python&logoColor=C9AA71" />
 <img src="https://img.shields.io/badge/Liger_Kernel-1_merged-111111?style=flat-square&logo=linkedin&logoColor=C9AA71" />
